@@ -118,7 +118,7 @@ entity_schema = {
 "required": ["entities"],
 "additionalProperties": False
 }
-Code
+
 test_prompt = "Apple Inc. was founded by Steve Jobs in Cupertino."
 
 # Note: This requires a valid API key to run. 
