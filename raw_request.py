@@ -19,7 +19,6 @@ model: str = "gpt-4o-2024-08-06"
 """
 Sends a raw HTTP POST request to an OpenAI-compatible endpoint to get
 guaranteed structured data.
-Code
 Why Raw HTTP? 
 SDKs (like 'openai-python') add overhead and abstract away the underlying 
 JSON payload. In high-performance or restricted environments, you need 
